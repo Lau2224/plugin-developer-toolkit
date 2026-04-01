@@ -1,0 +1,25 @@
+{
+  "name": "plugin-developer-toolkit",
+  "description": "Complete toolkit for building, testing, validating, and publishing Claude Code and Cowork plugins. Includes scaffolding, validation, testing, packaging, and full documentation for plugins, skills, agents, hooks, MCP servers, and connectors.",
+  "version": "1.0.0",
+  "author": {
+    "name": "CIAPO",
+    "email": "ciapo@local"
+  },
+  "license": "MIT",
+  "keywords": [
+    "plugin",
+    "developer",
+    "toolkit",
+    "scaffolding",
+    "validation",
+    "testing",
+    "packaging",
+    "skills",
+    "agents",
+    "hooks",
+    "mcp",
+    "connectors"
+  ],
+  "skills": "./skills/"
+}
